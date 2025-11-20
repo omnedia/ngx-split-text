@@ -1,9 +1,10 @@
-{
+﻿{
   "name": "@omnedia/ngx-split-text",
-  "version": "3.0.3",
+  "description": "An angular component library to animate text.",
+  "version": "4.0.0",
   "peerDependencies": {
-    "@angular/common": "^20.0.0",
-    "@angular/core": "^20.0.0",
+    "@angular/common": "21.0.0",
+    "@angular/core": "21.0.0",
     "gsap": "^3.13.0"
   },
   "dependencies": {
